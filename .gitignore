@@ -33,3 +33,13 @@ coverage/
 *.db
 *.db-journal
 .playwright-mcp/
+
+# Apps (projets séparés — ne plus rien tracker ici)
+apps/
+
+# Caches
+.ruff_cache/
+.serena/
+.opencode-edits.log
+.claude/
+.pi/
