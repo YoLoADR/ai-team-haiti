@@ -1,4 +1,41 @@
-# Context — Loop Engineering Todo App
+# Context — Loop Engineering Todo App (Équipe Haiti 🇭🇹)
+
+> **Construit avec DeepSeek** (ollama-cloud/glm-5.2:cloud via opencode) le 2026-08-03.
+> **Mis à jour** le 2026-08-04 — alignement Caraïbes + séparation équipes/projets.
+
+## Alignement Caraïbes
+
+Haiti fait partie du programme **AI Teams Caraïbes** — 3 équipes indépendantes
+qui partagent l'infrastructure mais gardent chacune son moteur et ses modèles.
+
+| Équipe | Repo équipe | Moteur | Projet | Repo projet |
+|---|---|---|---|---|
+| 🇨🇺 Cuba | `ai-team-cuba` | OpenHands | Todo | `todo-cuba` |
+| 🇭🇹 **Haiti** (cette équipe) | `ai-team-haiti` | Hermes v0.19.0 | Todo | `todo-haiti` |
+| 🇬🇫 Guyane | `ai-team-guyane` | Hermes v0.19.0 | ai-hirekit | `ai-hirekit` |
+
+### Membres de l'équipe Haiti
+
+| Rôle | Prénom | Modèle Ollama Cloud |
+|---|---|---|
+| Product Owner | **Jean-Marc** | `minimax-m3:cloud` |
+| Developer | **Mireille** | `kimi-k2.7-code:cloud` |
+| Lead Developer | **Frantz** | `deepseek-v4-pro:cloud` |
+
+### Séparation équipes/projets
+
+Le code Next.js vit dans `YoLoADR/todo-haiti` (séparé du repo équipe `ai-team-haiti`).
+Le workflow `haiti-loop.yml` est dans le repo projet et SSH vers VM 102 (Precision)
+pour déclencher les profils Hermes.
+
+### Kanban motherboard
+
+Project V2 "AI Teams Motherboard" (GitHub Project #4) — https://github.com/users/YoLoADR/projects/4
+Champ custom `Équipe` : 🇨🇺 Cuba, 🇭🇹 Haiti, 🇬🇫 Guyane.
+
+### Telegram
+
+`/haiti_po`, `/haiti_dev`, `/haiti_lead` pour s'adresser à Haiti.
 
 ## Goal
 
